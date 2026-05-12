@@ -1,0 +1,10 @@
+#explore variables
+#creating diffrent variables
+x=13
+name="Dawood"
+print(x)
+print(name)
+
+#user input
+name1=input("enter your name- ")
+print("Hello ",name1," welcome to codingal")
