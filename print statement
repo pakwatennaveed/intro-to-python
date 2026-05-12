@@ -1,0 +1,12 @@
+#explore print statement
+#print a sentence
+print("welcome to the world of programming.")
+
+#print a number
+print(28)
+
+#next line after print
+print("hello python \n hello world") 
+
+#print multipule argments
+print("hello",25)
